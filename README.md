@@ -287,3 +287,5 @@ MIT License — Free to use for educational purposes.
 ---
 
 **Made with ❤️ for Indian students · CBSE · ICSE · State Boards · Classes 1–12**
+#   E d u - a i  
+ 
